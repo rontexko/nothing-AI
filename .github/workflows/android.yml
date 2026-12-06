@@ -28,8 +28,14 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-        with:
-          packages: platform-tools
+
+      - name: Install Android NDK and CMake
+        run: sdkmanager "platform-tools" "cmake;3.22.1" "ndk;27.2.12479018"
+
+      - name: Download llama.cpp source
+        run: |
+          git clone https://github.com/ggml-org/llama.cpp.git llama.cpp
+          git -C llama.cpp checkout 845648f8a0a74c018feeb2209df046b16cb7522a
 
       - name: Build debug APK
         run: gradle assembleDebug
