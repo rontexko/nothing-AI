@@ -119,7 +119,7 @@ Java_com_nothingai_app_MainActivity_nativeGenerate(
     std::string answer;
     char piece[512];
 
-    for (int i = 0; i < 256; ++i) {
+    for (int i = 0; i < 48; ++i) {
         llama_token token = llama_sampler_sample(sampler, context, -1);
 
         if (llama_vocab_is_eog(vocab, token)) {
