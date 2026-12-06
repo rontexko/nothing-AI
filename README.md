@@ -1,27 +1,26 @@
-# NOTHING AI — Android starter
+# NOTHING AI
 
-This is an early Android UI starter, not a finished AI assistant APK.
+Offline multilingual Android AI assistant.
+
+## Project status
+This is an early-stage Android starter project, not a finished AI application.
 
 ## Current contents
 - Native Android app shell (Java)
-- Minimal black/white/red chat interface
-- Launcher label: NOTHING AI
-- GitHub Actions workflow to build a debug APK
+- Minimal black, white and red interface
+- GitHub Actions workflow for a debug APK
 
-## Not implemented yet
-- llama.cpp / GGUF native runtime integration
-- Model download and model management (LIGHT / BALANCED / PRO)
-- Persistent chat history, PDF export, settings and language selection
-- Release signing
-
-## Build
-Open this repository in Android Studio, or use the GitHub Actions workflow.
-The workflow creates a debug APK artifact.
+## Planned features
+- Offline AI with llama.cpp and GGUF models
+- LIGHT, BALANCED and PRO model options
+- Slovak, Czech and English support
+- Chat history and PDF export
+- Model download and management
 
 ## Privacy
-Do not commit passwords, API keys, personal documents, private chat logs, or signing keys.
-No personal user details are intentionally included in this starter.
-The app currently makes no network requests and does not connect to an AI model.
+- No personal user details are intentionally included.
+- Never commit passwords, API keys or private documents.
+- Models will be downloaded separately by each user.
 
-## Model licensing
-Before publishing model downloads or bundling any model, check the exact model's license and redistribution terms.
+## Licensing
+Model licenses must be checked before distributing model files.
